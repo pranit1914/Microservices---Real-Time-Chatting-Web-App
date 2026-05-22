@@ -1,0 +1,74 @@
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+**/dist/
+**/build/
+**/coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# Testing
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Terraform (if used later)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# AWS credentials
+.aws/
+credentials
+
+# SSL certificates and keys
+*.pem
+*.key
+*.crt
+
+# Misc
+*.zip
+*.tar
+*.gz
