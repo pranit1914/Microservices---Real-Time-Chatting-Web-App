@@ -348,6 +348,6 @@ Through this project:
 
 # 👨‍💻 Author
 
-Samarth Patil
+Pranit Pawar
 
 Cloud & DevOps Engineer | Full Stack Developer | AWS Enthusiast
